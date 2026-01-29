@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Colorful Portfolio</title>
+
+  <!-- Tailwind CSS CDN: This loads all Tailwind styles without installation -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-50 text-gray-800">
+
+  <!-- ================= NAVIGATION BAR ================= -->
+  <!-- This is the top menu with links to different sections -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <!-- Logo / Name -->
+      <h1 class="text-2xl font-bold text-indigo-600">Your Name</h1>
+
+      <!-- Menu Items -->
+      <ul class="hidden md:flex space-x-8 font-medium">
+        <li><a href="#home" class="hover:text-indigo-600">Home</a></li>
+        <li><a href="#about" class="hover:text-indigo-600">About</a></li>
+        <li><a href="#projects" class="hover:text-indigo-600">Projects</a></li>
+        <li><a href="#skills" class="hover:text-indigo-600">Skills</a></li>
+        <li><a href="#contact" class="hover:text-indigo-600">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <!-- Big welcome area with gradient background -->
+  <section id="home" class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white">
+    <div class="max-w-7xl mx-auto px-6 py-24 text-center">
+      <h2 class="text-4xl md:text-6xl font-extrabold mb-4">
+        Hi, I’m Your Name 👋
+      </h2>
+      <p class="text-lg md:text-2xl mb-8">
+        Computer Science Student & Aspiring Web Developer
+      </p>
+
+      <!-- Call to Action Buttons -->
+      <div class="flex justify-center gap-4">
+        <a href="#projects" class="bg-white text-indigo-600 px-6 py-3 rounded-full font-semibold shadow-lg hover:scale-105 transition">
+          View Projects
+        </a>
+        <a href="#contact" class="border-2 border-white px-6 py-3 rounded-full font-semibold hover:bg-white hover:text-indigo-600 transition">
+          Contact Me
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <!-- Profile picture and short bio -->
+  <section id="about" class="py-16">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+      <!-- Profile Image -->
+      <div class="flex justify-center">
+        <!-- Student should replace this image in images/profile.jpg -->
+        <img src="images/profile.jpg" alt="Profile Photo" class="w-64 h-64 object-cover rounded-full shadow-xl border-4 border-indigo-500">
+      </div>
+
+      <!-- About Text -->
+      <div>
+        <h3 class="text-3xl font-bold mb-4 text-indigo-600">About Me</h3>
+        <p class="text-lg leading-relaxed mb-4">
+          Hello! My name is <strong>Your Name</strong>. I am a passionate Computer Science student who loves learning web development and building creative projects.
+        </p>
+        <p class="text-lg leading-relaxed">
+          I am currently studying <strong>Computer Science</strong> and learning how to design and develop beautiful, responsive websites using modern technologies.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS SECTION ================= -->
+  <!-- Grid layout with 3 project cards -->
+  <section id="projects" class="bg-slate-100 py-16">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <h3 class="text-3xl font-bold text-center text-indigo-600 mb-12">My Projects</h3>
+
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Project Card 1 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="h-48 w-full object-cover" alt="Project 1">
+          <div class="p-6">
+            <h4 class="text-xl font-bold mb-2">Portfolio Website</h4>
+            <p class="mb-4">A modern personal portfolio built using HTML and Tailwind CSS.</p>
+            <a href="#" class="inline-block bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">View Project</a>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+          <img src="https://images.unsplash.com/photo-1550439062-609e1531270e" class="h-48 w-full object-cover" alt="Project 2">
+          <div class="p-6">
+            <h4 class="text-xl font-bold mb-2">To-Do App</h4>
+            <p class="mb-4">A simple task management web app for daily productivity.</p>
+            <a href="#" class="inline-block bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">View Project</a>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+          <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f" class="h-48 w-full object-cover" alt="Project 3">
+          <div class="p-6">
+            <h4 class="text-xl font-bold mb-2">Business Landing Page</h4>
+            <p class="mb-4">A responsive business website design for startups.</p>
+            <a href="#" class="inline-block bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">View Project</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= SKILLS SECTION ================= -->
+  <!-- Colorful skill badges -->
+  <section id="skills" class="py-16">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+
+      <h3 class="text-3xl font-bold text-indigo-600 mb-10">My Skills</h3>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        <span class="bg-orange-500 text-white px-6 py-3 rounded-full shadow-md">HTML</span>
+        <span class="bg-blue-500 text-white px-6 py-3 rounded-full shadow-md">CSS</span>
+        <span class="bg-cyan-500 text-white px-6 py-3 rounded-full shadow-md">Tailwind</span>
+        <span class="bg-yellow-400 text-black px-6 py-3 rounded-full shadow-md">JavaScript</span>
+        <span class="bg-gray-800 text-white px-6 py-3 rounded-full shadow-md">Git</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <!-- Simple styled form -->
+  <section id="contact" class="bg-gradient-to-r from-indigo-500 to-purple-600 py-16 text-white">
+    <div class="max-w-3xl mx-auto px-6">
+
+      <h3 class="text-3xl font-bold text-center mb-10">Contact Me</h3>
+
+      <form class="bg-white text-gray-800 p-8 rounded-xl shadow-lg space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        <input type="email" placeholder="Your Email" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+        <textarea rows="5" placeholder="Your Message" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+
+        <button type="submit" class="w-full bg-indigo-600 text-white py-3 rounded-lg hover:bg-indigo-700 transition">
+          Send Message
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <!-- Bottom copyright and social links -->
+  <footer class="bg-gray-900 text-white py-6">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+
+      <p>© 2026 Your Name. All rights reserved.</p>
+
+      <div class="flex gap-4">
+        <a href="#" class="hover:text-indigo-400">GitHub</a>
+        <a href="#" class="hover:text-indigo-400">LinkedIn</a>
+        <a href="#" class="hover:text-indigo-400">Twitter</a>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+                                                                    </html>
